@@ -15,7 +15,9 @@ Jakarta curated and short-list datasets.
 3. [Building / Infrastructure](#building---infrastructure)
     - [Building Permit (2012)](#building-permit-1998-2012)
 
-4. [Jakgo API](#jakgo-api)
+4. [Food / Prices](#food---prices)
+    - [Food Price](#food-price)
+5. [Jakgo API](#jakgo-api)
 
 ## General
 ### Administrative Area (2014)
@@ -175,6 +177,11 @@ Provinsi (Province): DKI Jakarta
 | number of building | `bangunan` | |
 | building area | `luas_bangunan` | |
 
+
+## Food / Prices
+
+### Food Price
+###### Source: [infopangan.jakarta.go.id](http://infopangan.jakarta.go.id/)
 
 ## Jakgo API
 
